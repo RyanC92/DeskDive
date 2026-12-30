@@ -10,7 +10,6 @@
 #
 # Everything installed points at the hidden tray host
 # (deskdive-ui-tray.ps1), so no console window appears.
-$ErrorActionPreference = 'Stop'
 
 # --- options (switchable for automation) -----------------------------------
 param(
@@ -20,6 +19,8 @@ param(
     [switch]$Desktop,
     [switch]$NonInteractive
 )
+
+$ErrorActionPreference = 'Stop'
 
 $script:HasChanged = $false
 

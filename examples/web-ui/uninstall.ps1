@@ -1,8 +1,6 @@
 # DeskDive UI — uninstall launch options (PATH / Start Menu / Startup / Desktop).
 # Prompts per option; defaults: remove what is installed, keep the rest.
 # Non-interactive:  uninstall.ps1 -All
-$ErrorActionPreference = 'Stop'
-
 param(
     [switch]$Path,
     [switch]$StartMenu,
@@ -11,6 +9,8 @@ param(
     [switch]$All,
     [switch]$NonInteractive
 )
+
+$ErrorActionPreference = 'Stop'
 
 $Project = $PSScriptRoot
 if (-not $Project) { $Project = 'C:\Users\rcurr\deskdive-ui' }
